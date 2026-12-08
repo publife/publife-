@@ -185,6 +185,59 @@ color:#f4f1ea;
 border:2px solid #b08d57;
 }
 
+.campaign-card{
+background:rgba(0,0,0,.58);
+border:1px solid rgba(176,141,87,.55);
+border-radius:28px;
+padding:30px 22px;
+margin-bottom:28px;
+backdrop-filter:blur(5px);
+}
+
+.campaign-eyebrow{
+color:#d2b07b;
+font-size:14px;
+letter-spacing:2px;
+font-weight:bold;
+margin-bottom:12px;
+}
+
+.campaign-card h2{
+color:#d2b07b;
+font-size:clamp(30px,6vw,44px);
+line-height:1.15;
+margin:0 0 18px;
+}
+
+.campaign-copy{
+font-size:18px;
+line-height:1.75;
+color:#f4f1ea;
+margin:0 auto 24px;
+max-width:560px;
+}
+
+.zeffy-embed{
+width:100%;
+min-height:450px;
+overflow:hidden;
+border-radius:16px;
+background:#fff;
+}
+
+.zeffy-embed iframe{
+display:block;
+width:100%;
+height:650px;
+border:0;
+}
+
+.other-ways{
+color:#d2b07b;
+font-size:23px;
+margin:38px 0 20px;
+}
+
 .footer{
 margin-top:80px;
 text-align:center;
@@ -274,14 +327,34 @@ margin-top:20px;
 <h1>Support PubLife</h1>
 
 <div class="intro-card">
-Every contribution helps hospitality workers facing medical emergencies.
-Choose the giving option that works best for you.
+Every contribution helps hospitality workers facing unforeseen medical expenses.
+Your support helps PubLife serve the people who spend their days serving our community.
 </div>
 
-<a href="https://www.zeffy.com/en-US/organizations/publife" class="donation-card">
-<div class="card-title">DONATE THROUGH ZEFFY</div>
-<div class="card-text">Our preferred giving platform. No platform fees for nonprofits.</div>
-</a>
+<section class="campaign-card" aria-labelledby="year-end-heading">
+<div class="campaign-eyebrow">GIVE BACK TO THOSE WHO GIVE SO MUCH</div>
+<h2 id="year-end-heading">Year-End Giving 2026</h2>
+<p class="campaign-copy">
+Help provide financial assistance to Kansas City hospitality workers facing unforeseen medical expenses.
+Your generosity strengthens the safety net for the people who serve our community.
+</p>
+
+<div class="zeffy-embed">
+<div data-zeffy-embed data-form-url="/embed/donation-form/publife-year-end-giving--2026"></div>
+<div data-zeffy-embed-fallback style="display:none;">
+<div style="position:relative;overflow:hidden;height:650px;width:100%;">
+<iframe
+title="PubLife Year-End Giving 2026 donation form powered by Zeffy"
+style="position:absolute;border:0;top:0;left:0;bottom:0;right:0;width:100%;height:100%"
+data-zeffy-embed-src="https://www.zeffy.com/embed/donation-form/publife-year-end-giving--2026"
+allowpaymentrequest
+allowtransparency="true"></iframe>
+</div>
+</div>
+</div>
+</section>
+
+<h2 class="other-ways">Other Ways to Give</h2>
 
 <a href="https://gofund.me/35bd90c1a" class="donation-card">
 <div class="card-title">DONATE THROUGH GOFUNDME</div>
@@ -318,6 +391,11 @@ Learn More →
 </div>
 
 </div>
+
+<script
+src="https://www.zeffy.com/embed/v2/zeffy-embed.js"
+onerror="document.querySelectorAll('[data-zeffy-embed-fallback]').forEach(function(el){el.style.display='block';el.querySelectorAll('iframe[data-zeffy-embed-src]').forEach(function(f){f.src=f.getAttribute('data-zeffy-embed-src');});});">
+</script>
 
 <script>
 const mobileMenu=document.getElementById("mobileMenu");
